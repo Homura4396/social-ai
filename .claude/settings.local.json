@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//mnt/d/laioffer/project/socialai/social-ai/**)",
+      "Bash(./mvnw spring-boot:run)",
+      "Read(//mnt/**)",
+      "Bash(ls /mnt/)",
+      "Bash(mvn --version)",
+      "Bash(mvn spring-boot:run)",
+      "Bash(netstat -ano)",
+      "Bash(ls /d/laioffer/project/socialai/social-ai/backend/.idea/*.iml)"
+    ]
+  }
+}
